@@ -83,7 +83,7 @@ export const siteConfig = {
     {
       date: process.env.NEXT_PUBLIC_TIMELINE_2_DATE || "July 15, 2025",
       title: process.env.NEXT_PUBLIC_TIMELINE_2_TITLE || "Unauthorized Diversion of Inheritance Funds",
-      description: process.env.NEXT_PUBLIC_TIMELINE_2_DESC || "Inheritance funds originating from Chase Bank were diverted to an account belonging to Danny K. Lewi without authorization. This diversion was later linked to a coordinated fraud scheme.",
+      description: process.env.NEXT_PUBLIC_TIMELINE_2_DESC || "Funds totaling $1,000,000, originating from Chase Bank, were unlawfully diverted to an account held by Sean Holcombe through the use of a fraudulent marriage certificate. This diversion was subsequently linked to a coordinated scam operation.",
       status: "completed" as const,
     },
     {
